@@ -268,7 +268,8 @@ html{scroll-padding-top:82px}
 }
 
 /* Final issue: justified reading text; explicitly selected paragraph alignment still takes precedence. */
-.article-body p:not(.caption):not(.signature){text-align:justify;text-justify:auto;overflow-wrap:anywhere}
+.article-body p:not(.caption):not(.signature){font-size:18px;text-align:justify;text-justify:auto;overflow-wrap:anywhere}
+@media(max-width:650px){.article-body p:not(.caption):not(.signature){font-size:17px}}
 .article-body .photo-triptych{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;align-items:center}
 .article-body .photo-triptych img{width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain}
 .photo-triptych .image-zoom{display:none}
